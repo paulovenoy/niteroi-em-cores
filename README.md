@@ -1,6 +1,6 @@
 # Niterói em Cores
 
-Um atlas cromático de Niterói. Explore três lugares da cidade por suas fotografias e leve as cores do concreto, da serra e do litoral para um projeto seu.
+Um atlas cromático de Niterói. Explore cinco lugares da cidade por suas fotografias e leve as cores do concreto, da serra e do litoral para um projeto seu.
 
 [Explorar o site](https://paulovenoy.github.io/niteroi-em-cores/)
 
@@ -8,9 +8,9 @@ Um atlas cromático de Niterói. Explore três lugares da cidade por suas fotogr
 
 ## Como explorar
 
-- Navegue pelo acervo ou abra uma ficha pelos marcadores do mapa.
+- Navegue pelo acervo, busque um lugar, filtre por tipo ou abra uma ficha pelos marcadores do mapa.
 - Toque numa amostra para copiar o hexadecimal ou baixe as cinco variáveis CSS.
-- Exporte um cartão PNG da paleta ou compartilhe o link direto da ficha.
+- Copie a paleta inteira, exporte um cartão PNG ou compartilhe o link direto da ficha.
 - Guarde os favoritos neste navegador, sem precisar de conta.
 
 ## Implementação
@@ -30,6 +30,8 @@ As fotografias foram redimensionadas e convertidas para WebP. Cada versão mant�
 | MAC | [Michael McKinley](https://commons.wikimedia.org/wiki/File:MAC_Niteroi_RJ_01.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Parque da Cidade | [Mareas84](https://commons.wikimedia.org/wiki/File:Parque_da_Cidade_de_Niter%C3%B3i.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | Itacoatiara | [Marinelson Almeida Silva](https://commons.wikimedia.org/wiki/File:Praia_de_Itacoatiara_-_Niter%C3%B3i_-_RJ_(14134675117).jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| Fortaleza de Santa Cruz | [Marcilio.carmo](https://commons.wikimedia.org/wiki/File:Fortaleza_de_Santa_Cruz,_Niter%C3%B3i.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Icaraí | [Marinelson Almeida Silva](https://commons.wikimedia.org/wiki/File:Praia_de_Icara%C3%AD_-_Niter%C3%B3i_RJ_(9231021189).jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 
 [Licença do Leaflet](assets/LICENSE) · [Créditos cartográficos do OpenStreetMap](https://www.openstreetmap.org/copyright)
 
