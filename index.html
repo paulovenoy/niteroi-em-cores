@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf7ef"><meta name="description" content="Um atlas de Niterói em fotografias e paletas de cor. Explore a cidade, guarde suas cores e exporte para seus projetos.">
+<title>Niterói em Cores — Atlas cromático</title>
+<link rel="icon" href="assets/favicon.png"><link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="assets/leaflet.css"><script defer src="assets/leaflet.js"></script>
+<script defer src="colors.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><a class="brand" href="#inicio"><i class="wheel"></i>Niterói em Cores</a><nav aria-label="Principal"><a href="#acervo">Acervo</a><button id="mapNav">Mapa</button><button id="savedNav">♡ Salvas <span id="count">0</span></button></nav></header>
+<main id="inicio">
+<section class="hero" aria-label="Apresentação do atlas">
+<img class="heroPhoto" src="assets/mac.webp" alt="Museu de Arte Contemporânea de Niterói diante da Baía de Guanabara">
+<div class="heroCopy"><div class="kicker"><b></b> ATLAS CROMÁTICO · RJ</div><h1>Niterói<br><em>em Cores.</em></h1><p>Um passeio pela cidade, uma paleta por vez.</p><a class="cta" href="#acervo">Explorar paletas <span>↓</span></a></div>
+<button class="photoTag" data-open="mac"><small>FOTOGRAFIA EM DESTAQUE</small>MAC de Niterói ↗</button>
+</section>
+<section id="acervo"><div class="sectionHead"><div><p class="eyebrow">COLEÇÃO FOTOGRÁFICA</p><h2>Paletas da cidade<span>.</span></h2></div><div class="switch" aria-label="Visualização"><button id="gridBtn" aria-pressed="true">▦ Acervo</button><button id="mapBtn" aria-pressed="false">⌖ Mapa</button></div></div>
+<div id="cards"></div>
+<div id="mapView" hidden><div id="locations"></div><div id="mapPanel"></div></div>
+</section>
+</main>
+<footer><a class="brand" href="#inicio"><i class="wheel"></i>Niterói em Cores</a><a href="https://github.com/paulovenoy/niteroi-em-cores">Projeto de Paulo Venoy ↗</a></footer>
+<dialog id="detail" aria-labelledby="detailTitle"><button class="close" aria-label="Fechar">×</button><div id="detailBody"></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>
